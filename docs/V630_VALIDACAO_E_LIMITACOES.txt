@@ -1,0 +1,12 @@
+TRADE CONTROL V6.3.0 — VALIDACAO ESTATICA
+
+Resultado: aprovado nas verificacoes estaticas executadas.
+
+- JS: auth.js, login-experience.js, entrada-painel.js e page-boot.js sem erros de sintaxe.
+- CSS: login.css e entrada-painel.css sem erros de parsing.
+- HTML: login.html sem IDs duplicados e com recursos locais existentes.
+- Painéis: admin.html, financeiro.html e diretoria.html carregam a camada de chegada.
+- Segurança: signInWithPassword, leitura de profiles, is_active e rotas de papel preservados.
+- Banco: nenhuma migration/SQL alterada.
+
+Limitação: o Chromium local retornou ERR_BLOCKED_BY_ADMINISTRATOR ao abrir o endereço de teste. A revisão visual manual e os testes com usuário real do Supabase ainda são necessários.

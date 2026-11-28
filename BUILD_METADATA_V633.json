@@ -1,0 +1,23 @@
+{
+  "project": "TRADE CONTROL",
+  "version": "6.3.3",
+  "title": "Totais organizados nos Dashboards ADM e Diretoria",
+  "base": "6.3.2 — Filtros e totais",
+  "database_migration_required": false,
+  "scope": [
+    "dashboard totals ADM",
+    "dashboard totals Diretoria",
+    "group/category filter alignment",
+    "unique negotiation totals"
+  ],
+  "validation": {
+    "dashboard_summary_regression": "passed",
+    "filter_regression_tests": "passed",
+    "javascript_syntax": "passed",
+    "css_parse": "passed",
+    "local_references": "passed",
+    "html_ids": "passed",
+    "zip_integrity": "passed_after_packaging",
+    "browser_supabase_session": "not_run"
+  }
+}

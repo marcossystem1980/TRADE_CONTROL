@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1a16">
+  <meta name="description" content="Acesso seguro ao TRADE CONTROL — Gestão Comercial.">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css">
+  <title>Entrar · TRADE CONTROL</title>
+</head>
+<body class="login-page">
+  <div class="login-atmosphere" aria-hidden="true">
+    <span class="atmosphere-grid"></span>
+    <span class="atmosphere-glow atmosphere-glow-a"></span>
+    <span class="atmosphere-glow atmosphere-glow-b"></span>
+    <span class="atmosphere-line atmosphere-line-a"></span>
+    <span class="atmosphere-line atmosphere-line-b"></span>
+  </div>
+
+  <div class="login-page-frame">
+    <header class="login-topbar">
+      <a class="login-brand-lockup" href="index.html" aria-label="TRADE CONTROL — início">
+        <span class="brand-monogram" aria-hidden="true">TC</span>
+        <span class="brand-lockup-divider" aria-hidden="true"></span>
+        <span class="brand-lockup-product"><small>PLATAFORMA DE GESTÃO</small><strong>TRADE CONTROL</strong></span>
+      </a>
+      <div class="login-top-status"><span class="status-led" aria-hidden="true"></span><span>AMBIENTE CORPORATIVO</span><i aria-hidden="true"></i><b>ACESSO INDIVIDUAL</b></div>
+    </header>
+
+    <main class="login-main" id="main-content">
+      <section class="login-hero" aria-labelledby="brandTitle">
+        <div class="hero-copy">
+          <p class="login-eyebrow"><span></span> GESTÃO COMERCIAL INTELIGENTE</p>
+          <h1 id="brandTitle"><span>TRADE</span><br>CONTROL<span class="title-period">.</span></h1>
+          <p class="hero-description">Negociações organizadas.<br><strong>Decisões com clareza e confiança.</strong></p>
+          <div class="hero-principles" aria-label="Princípios da plataforma">
+            <span><i>01</i> Precisão</span>
+            <span><i>02</i> Transparência</span>
+            <span><i>03</i> Confiança</span>
+          </div>
+        </div>
+
+        <figure class="lion-hero" aria-hidden="true">
+          <span class="lion-orbit lion-orbit-a"></span>
+          <span class="lion-orbit lion-orbit-b"></span>
+          <span class="lion-aura"></span>
+          <img src="assets/leao-login-green.jpg" alt="" fetchpriority="high">
+          <figcaption><span></span> FORÇA · CONFIANÇA · DIREÇÃO <span></span></figcaption>
+        </figure>
+        <div class="hero-signature" aria-hidden="true"><span>TC</span><i></i><small>GESTÃO QUE GERA RESULTADOS</small></div>
+      </section>
+
+      <section class="login-access" aria-labelledby="loginTitle">
+        <div class="login-glass-card">
+          <div class="glass-card-topline"><span>ÁREA RESTRITA</span><span class="glass-card-mark">TC</span><span>LOGIN SEGURO</span></div>
+          <header class="login-heading">
+            <p class="login-access-overline">BEM-VINDO AO TRADE CONTROL</p>
+            <h2 id="loginTitle">Acesse seu ambiente.</h2>
+            <p>Entre com suas credenciais corporativas para continuar.</p>
+          </header>
+
+          <form id="loginForm" class="login-form" novalidate>
+            <label class="auth-field" for="email">
+              <span>E-MAIL CORPORATIVO</span>
+              <span class="input-shell">
+                <span class="field-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg></span>
+                <input id="email" name="email" type="email" autocomplete="username" placeholder="seu.email@empresa.com" required>
+              </span>
+            </label>
+            <label class="auth-field" for="password">
+              <span>SENHA</span>
+              <span class="input-shell">
+                <span class="field-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+                <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+                <button class="reveal-button" type="button" id="togglePassword" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+              </span>
+            </label>
+            <div class="form-options"><span class="form-hint">Seu perfil é reconhecido pela conta.</span><button type="button" class="link-button" id="forgotPassword">Esqueci minha senha</button></div>
+            <div id="authFeedback" class="auth-feedback" role="status" aria-live="polite" hidden></div>
+            <button type="submit" class="login-submit" id="loginSubmit"><span class="login-submit-label">Entrar na plataforma</span><span class="login-submit-spinner" aria-hidden="true"></span><svg class="login-submit-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          </form>
+
+          <section id="recoveryPanel" class="recovery-panel" hidden>
+            <div class="recovery-heading"><b>Redefinir senha</b><p>Informe seu e-mail para receber um link seguro.</p></div>
+            <label class="auth-field" for="recoveryEmail"><span>E-MAIL CADASTRADO</span><span class="input-shell"><span class="field-symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 8 8 6 8-6"/></svg></span><input id="recoveryEmail" type="email" autocomplete="email" placeholder="seu.email@empresa.com"></span></label>
+            <div class="recovery-actions"><button type="button" class="quiet-button" id="forgotPasswordBack">Voltar</button><button type="button" class="login-submit compact" id="recoverySubmit">Enviar link</button></div>
+          </section>
+
+          <div class="login-security"><span class="security-icon" aria-hidden="true">✓</span><span>Seu acesso respeita as permissões autorizadas no sistema.</span></div>
+          <footer class="login-access-footer"><span class="footer-emblem">TC</span><span>USO CORPORATIVO</span><i></i><span>ACESSO PROTEGIDO</span></footer>
+        </div>
+      </section>
+    </main>
+
+    <footer class="login-global-footer"><span>TRADE CONTROL</span><i></i><span>PRECISÃO</span><b>•</b><span>TRANSPARÊNCIA</span><b>•</b><span>GESTÃO</span><span class="global-footer-right">© GRUPO ZANOL &amp; THOMAZ</span></footer>
+  </div>
+
+  <section class="login-transition" id="loginTransition" aria-hidden="true" aria-live="polite">
+    <div class="transition-atmosphere" aria-hidden="true"></div>
+    <div class="transition-orbit transition-orbit-one" aria-hidden="true"></div>
+    <div class="transition-orbit transition-orbit-two" aria-hidden="true"></div>
+    <div class="transition-lion-stage" aria-hidden="true">
+      <div class="transition-lion-glow"></div>
+      <div class="transition-lion-image"><img src="assets/leao-login-green.jpg" alt=""></div>
+      <div class="transition-lion-ring"></div>
+    </div>
+    <div class="transition-content">
+      <div class="transition-company-lockup"><span class="transition-monogram">TC</span><span><small>PLATAFORMA DE GESTÃO</small><strong>TRADE CONTROL</strong></span></div>
+      <p class="transition-kicker">ACESSO AUTORIZADO</p>
+      <h2><span>TRADE</span><br>CONTROL.</h2>
+      <p class="transition-role" id="transitionRole">AMBIENTE CORPORATIVO</p>
+      <p class="transition-status" id="transitionStatus">Validando sua entrada na plataforma</p>
+      <div class="transition-progress" role="progressbar" aria-label="Preparando ambiente" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="transitionProgress"><span id="transitionProgressBar"></span></div>
+      <div class="transition-steps" aria-hidden="true"><span class="transition-step is-current" data-step="1"><i>01</i> Acesso</span><span class="transition-step" data-step="2"><i>02</i> Permissões</span><span class="transition-step" data-step="3"><i>03</i> Painel</span></div>
+      <p class="transition-security">CONEXÃO SEGURA · PERFIL VALIDADO</p>
+    </div>
+    <div class="transition-bottom-line"><span>PRECISÃO</span><b>•</b><span>TRANSPARÊNCIA</span><b>•</b><span>GESTÃO</span></div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/login-experience.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

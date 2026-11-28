@@ -1,0 +1,31 @@
+{
+  "project": "TRADE CONTROL",
+  "version": "6.3.4.2",
+  "title": "Histórico geral de auditoria e Fechamentos reais do ADM",
+  "base": "6.3.4.1 — Diretoria integrada ao Supabase; identidade visual V6.3.4 preservada",
+  "database_migration_required": true,
+  "migration": "supabase/migrations/202611260002_trade_admin_exports_history.sql",
+  "scope": [
+    "ADM: audit_log combinado com finance_validation_events",
+    "ADM: filtros de auditoria por área, operação, intervalo de datas e busca",
+    "ADM: exportação Excel mensal por competência real",
+    "ADM: backup tabular das tabelas operacionais e acervo histórico bruto",
+    "ADM: histórico persistente de arquivos gerados em Storage privado",
+    "Acesso de exportações limitado ao papel trade_admin",
+    "Nenhuma alteração nas regras comerciais ou nos dados existentes"
+  ],
+  "validation": {
+    "admin_operations_regression": "passed",
+    "filter_regression_tests": "passed_22",
+    "dashboard_summary_regression": "passed_8",
+    "director_supabase_readonly_mock": "passed",
+    "xlsx_openpyxl_roundtrip": "passed",
+    "javascript_syntax": "passed",
+    "css_parse": "passed",
+    "local_references": "passed",
+    "html_ids": "passed",
+    "zip_integrity": "to_be_verified_after_packaging",
+    "remote_migration": "not_run_user_validation_required",
+    "live_supabase_sessions": "not_run_user_validation_required"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "project": "TRADE CONTROL",
+  "version": "6.3.4.3",
+  "title": "Padronização visual dos filtros Modalidade e Ano",
+  "base": "6.3.4.2 — Diretoria integrada, auditoria e Fechamentos ADM homologados; identidade visual V6.3.4 preservada",
+  "database_migration_required": false,
+  "scope": [
+    "Modalidade utiliza seletor personalizado compartilhando o estilo dos filtros em lista",
+    "Ano utiliza seletor personalizado com Todos os anos e anos disponíveis",
+    "Seleção única acessível por rádio; filtros múltiplos preservados",
+    "Fechamento externo e retorno de foco tratados para ambos os tipos de seletor",
+    "Nenhuma mudança em Supabase, autenticação, permissões ou regras comerciais"
+  ],
+  "validation": {
+    "filter_regression_tests": "passed_22",
+    "single_filter_regression": "passed_5",
+    "dashboard_summary_regression": "passed_8",
+    "director_supabase_readonly_mock": "passed",
+    "admin_operations_regression": "passed",
+    "javascript_syntax": "passed",
+    "css_parse": "passed",
+    "html_ids_and_local_references": "passed",
+    "zip_integrity": "pending_packaging_check",
+    "remote_supabase": "unchanged_not_required"
+  }
+}

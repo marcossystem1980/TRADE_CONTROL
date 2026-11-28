@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173a48">
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/login.css">
+  <title>Nova senha · TRADE CONTROL</title>
+</head>
+<body class="login-page">
+  <main class="login-layout password-layout">
+    <section class="login-brand-panel"><div class="brand-panel-content"><div class="product-brand"><span class="product-mark">TC</span><span><strong>TRADE CONTROL</strong><small>GESTÃO COMERCIAL</small></span></div><div class="brand-message"><span class="brand-kicker">SEGURANÇA DA CONTA</span><h1>Uma nova senha.<br><em>Seu acesso protegido.</em></h1><p>Escolha uma senha pessoal e mantenha seu acesso individual.</p></div><div class="brand-foot"><span class="brand-line"></span><span>ACESSO CORPORATIVO</span></div></div><div class="brand-art" aria-hidden="true"></div></section>
+    <section class="login-form-panel"><div class="login-form-wrap"><div class="login-company-logo" role="img" aria-label="Grupo Zanol & Thomaz"></div><div class="form-heading"><span class="form-eyebrow">RECUPERAÇÃO DE ACESSO</span><h2>Defina sua nova senha</h2><p>Use pelo menos 8 caracteres.</p></div>
+      <form id="newPasswordForm" class="login-form" hidden>
+        <label class="auth-field" for="newPassword"><span>Nova senha</span><span class="input-shell"><span class="field-symbol">⌑</span><input id="newPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Mínimo de 8 caracteres"></span></label>
+        <label class="auth-field" for="confirmPassword"><span>Confirmar nova senha</span><span class="input-shell"><span class="field-symbol">⌑</span><input id="confirmPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Repita a nova senha"></span></label>
+        <button type="submit" class="login-submit" id="savePassword">Salvar nova senha <span>→</span></button>
+      </form>
+      <div id="passwordFeedback" class="auth-feedback" role="status" aria-live="polite" hidden></div>
+      <a class="back-login" href="login.html">Voltar ao login</a>
+      <footer class="login-footer"><span>TRADE CONTROL</span><span>Ambiente seguro · Gestão Comercial</span></footer>
+    </div></section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/auth-password.js"></script>
+</body>
+</html>

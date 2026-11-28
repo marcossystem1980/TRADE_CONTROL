@@ -1,0 +1,4 @@
+project_id = "trade-control"
+
+[functions.trade-admin-access]
+verify_jwt = true

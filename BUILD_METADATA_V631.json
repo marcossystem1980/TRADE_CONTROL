@@ -1,0 +1,20 @@
+{
+  "project": "TRADE CONTROL",
+  "version": "6.3.1",
+  "release_name": "LOJAS ESPECÍFICAS POR NEGOCIAÇÃO FARMARCAS",
+  "base": "TRADE_CONTROL_V6_3_0_LOGIN_EXPERIENCE",
+  "date": "2026-11-26",
+  "scope": [
+    "Login visual redesign using TRADE CONTROL's own lion asset",
+    "Post-authentication transition for trade_admin, finance and director",
+    "Short destination reveal after page authorization and module initialization",
+    "Optional store selection on TRADE FARMARCAS negotiations, filtered by selected commercial groups",
+    "Transactional store relationships through negotiation_commercial_stores and trade_save_negotiation_with_stores",
+    "Store quick-details panel in ADM and Finance negotiation detail drawers"
+  ],
+  "backend_changed": true,
+  "sql_migration_required": true,
+  "supabase_auth_preserved": true,
+  "manual_visual_browser_test_required": true,
+  "manual_supabase_migration_required": true
+}

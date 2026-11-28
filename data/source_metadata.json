@@ -1,0 +1,245 @@
+{
+  "batch_id": "d2f18b6a-1f45-4f7c-9055-202611100001",
+  "source_file_name": "RECEBIMENTOS DE TRADE 2025-2026(2).xlsx",
+  "sha256": "181105f4fba3e0e514eb2462206519906f79d0d71e52a52cce4741f270a77423",
+  "sheet_count": 26,
+  "nonempty_source_rows_exported": 1406,
+  "formula_rows": 121,
+  "formula_cells": 121,
+  "sheets": [
+    {
+      "source_sheet": "JANEIRO 2025 ACORDOS",
+      "used_range": "A1:I59",
+      "used_rows": 59,
+      "nonempty_rows": 57,
+      "repeated_header_rows": 2,
+      "rows_with_formulas": 2,
+      "formula_cells": 2
+    },
+    {
+      "source_sheet": "FEVEREIRO",
+      "used_range": "A1:I71",
+      "used_rows": 71,
+      "nonempty_rows": 70,
+      "repeated_header_rows": 4,
+      "rows_with_formulas": 4,
+      "formula_cells": 4
+    },
+    {
+      "source_sheet": "MARÇO",
+      "used_range": "A1:I71",
+      "used_rows": 71,
+      "nonempty_rows": 69,
+      "repeated_header_rows": 4,
+      "rows_with_formulas": 4,
+      "formula_cells": 4
+    },
+    {
+      "source_sheet": "ABRIL",
+      "used_range": "A1:I70",
+      "used_rows": 70,
+      "nonempty_rows": 68,
+      "repeated_header_rows": 4,
+      "rows_with_formulas": 4,
+      "formula_cells": 4
+    },
+    {
+      "source_sheet": "MAIO",
+      "used_range": "A1:E43",
+      "used_rows": 43,
+      "nonempty_rows": 37,
+      "repeated_header_rows": 5,
+      "rows_with_formulas": 3,
+      "formula_cells": 3
+    },
+    {
+      "source_sheet": "JUNHO",
+      "used_range": "A1:E80",
+      "used_rows": 80,
+      "nonempty_rows": 71,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 5,
+      "formula_cells": 5
+    },
+    {
+      "source_sheet": "JULHO",
+      "used_range": "A1:E90",
+      "used_rows": 90,
+      "nonempty_rows": 81,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "AGOSTO",
+      "used_range": "A1:E69",
+      "used_rows": 69,
+      "nonempty_rows": 58,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "SETEMBRO",
+      "used_range": "A1:E75",
+      "used_rows": 75,
+      "nonempty_rows": 64,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "OUTUBRO",
+      "used_range": "A1:E68",
+      "used_rows": 68,
+      "nonempty_rows": 58,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "NOVEMBRO",
+      "used_range": "A1:E78",
+      "used_rows": 78,
+      "nonempty_rows": 66,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "DEZEMBRO",
+      "used_range": "A1:E76",
+      "used_rows": 76,
+      "nonempty_rows": 65,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "AÇÕES MARKETING 2025",
+      "used_range": "A1:E18",
+      "used_rows": 18,
+      "nonempty_rows": 18,
+      "repeated_header_rows": 1,
+      "rows_with_formulas": 1,
+      "formula_cells": 1
+    },
+    {
+      "source_sheet": "CORRIDA 2025",
+      "used_range": "A1:D15",
+      "used_rows": 15,
+      "nonempty_rows": 15,
+      "repeated_header_rows": 1,
+      "rows_with_formulas": 1,
+      "formula_cells": 1
+    },
+    {
+      "source_sheet": "CORRIDA OUTUBRO2025",
+      "used_range": "A1:D18",
+      "used_rows": 18,
+      "nonempty_rows": 18,
+      "repeated_header_rows": 1,
+      "rows_with_formulas": 1,
+      "formula_cells": 1
+    },
+    {
+      "source_sheet": "CORRIDA 9 ANOS2026",
+      "used_range": "A1:E24",
+      "used_rows": 24,
+      "nonempty_rows": 24,
+      "repeated_header_rows": 1,
+      "rows_with_formulas": 1,
+      "formula_cells": 1
+    },
+    {
+      "source_sheet": "JANEIRO26",
+      "used_range": "A1:E81",
+      "used_rows": 81,
+      "nonempty_rows": 69,
+      "repeated_header_rows": 8,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "FEVEREIRO26",
+      "used_range": "A1:E65",
+      "used_rows": 65,
+      "nonempty_rows": 54,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "MARÇO26",
+      "used_range": "A1:E56",
+      "used_rows": 56,
+      "nonempty_rows": 45,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "ABRIL26",
+      "used_range": "A1:E67",
+      "used_rows": 67,
+      "nonempty_rows": 55,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "MAIO26",
+      "used_range": "A1:E62",
+      "used_rows": 62,
+      "nonempty_rows": 49,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "JUNHO26",
+      "used_range": "A1:E66",
+      "used_rows": 66,
+      "nonempty_rows": 56,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "JULHO26 ",
+      "used_range": "A1:E72",
+      "used_rows": 72,
+      "nonempty_rows": 60,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 7,
+      "formula_cells": 7
+    },
+    {
+      "source_sheet": "AGOSTO26",
+      "used_range": "A1:E69",
+      "used_rows": 69,
+      "nonempty_rows": 59,
+      "repeated_header_rows": 7,
+      "rows_with_formulas": 6,
+      "formula_cells": 6
+    },
+    {
+      "source_sheet": "SETEMBRO.26",
+      "used_range": "A1:E72",
+      "used_rows": 72,
+      "nonempty_rows": 63,
+      "repeated_header_rows": 6,
+      "rows_with_formulas": 5,
+      "formula_cells": 5
+    },
+    {
+      "source_sheet": "OUTUBRO26",
+      "used_range": "A1:E66",
+      "used_rows": 66,
+      "nonempty_rows": 57,
+      "repeated_header_rows": 6,
+      "rows_with_formulas": 5,
+      "formula_cells": 5
+    }
+  ]
+}

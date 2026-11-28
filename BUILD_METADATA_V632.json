@@ -1,0 +1,22 @@
+{
+  "project": "TRADE CONTROL",
+  "version": "6.3.2",
+  "title": "Filtros consistentes e totais",
+  "base": "6.3.1 — Lojas específicas por negociação FARMARCAS",
+  "database_migration_required": false,
+  "scope": [
+    "shared filters",
+    "dashboard totals",
+    "table totals",
+    "remove aggregation note"
+  ],
+  "validation": {
+    "javascript_syntax": "passed",
+    "css_parse": "passed",
+    "filter_regression_tests": "passed",
+    "local_references": "passed",
+    "html_ids": "passed",
+    "zip_integrity": "passed_after_packaging",
+    "browser_supabase_session": "not_run"
+  }
+}

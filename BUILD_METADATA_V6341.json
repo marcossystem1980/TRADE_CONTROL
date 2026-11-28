@@ -1,0 +1,26 @@
+{
+  "project": "TRADE CONTROL",
+  "version": "6.3.4.1",
+  "title": "Diretoria integrada ao Supabase em modo somente leitura",
+  "base": "6.3.4 — Estilo dos Totais",
+  "database_migration_required": false,
+  "scope": [
+    "Diretoria real data mode before core initialization",
+    "reuse shared ADM Supabase negotiation loader and normalization",
+    "read-only catalogs limited to groups, classifications and stores",
+    "shared dashboard filters and totals for ADM and Diretoria",
+    "remove director write actions from frontend interface",
+    "suppress all demo data while real data loads or if loading fails"
+  ],
+  "validation": {
+    "filter_regression_tests": "passed_22",
+    "dashboard_summary_regression": "passed_8",
+    "director_supabase_readonly_mock": "passed",
+    "javascript_syntax": "passed",
+    "css_parse": "passed",
+    "local_references": "passed",
+    "html_ids": "passed",
+    "zip_integrity": "verified_after_packaging",
+    "remote_supabase_session": "not_run_user_validation_required"
+  }
+}
